@@ -1,0 +1,5 @@
+ Python Programming Introduction
+
+    python is a high-level,interpreted programming language known for its simplicity and readability.
+    Created by guida van Rossum and first released i  1991, Pythhon has become one of the most popular programming language in the world.
+    

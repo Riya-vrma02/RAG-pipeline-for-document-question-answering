@@ -1,0 +1,8 @@
+Machine Learning Basics 
+    Types of machine learning : 
+    1. supervised learning:learning with labeled digram.
+    2. unsupervused learning:finding patterns in unlabeled data
+    3. reinforcement learning: learning through rewards and penalties
+
+    Applications include large recognition, speech precessing annd recommendation systems
+    
